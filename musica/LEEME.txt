@@ -1,0 +1,10 @@
+Música del juego: temas del Ninja Adventure Asset Pack, de Pixel-boy y AAA.
+Licencia CC0 (dominio público; ver ../arte/ninja/LICENSE.txt). No exige citar, pero se agradece.
+
+- theme_lost_village.ogg: el pueblo, la casa y las cabañas
+- theme_plain.ogg: los sitios de aventura (bosque, Tierras Salvajes, laberinto…)
+- theme_swamp.ogg: los sitios de misterio (barco fantasma, ruinas, volcán, templo, cueva)
+- theme_dream.ogg: el fondo del mar y el final del diario de la abuela
+
+Página del pack: https://pixel-boy.itch.io/ninja-adventure-asset-pack
+Sacados de: https://github.com/pixel-boy/NinjaAdventure (audio/music/)
